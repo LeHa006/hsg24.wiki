@@ -5,10 +5,12 @@
 - Duyệt (size, length)
 - s1 + s2, append
 - st1.compare(st2) 
-- substr
-- stoi, stoll (to_string)
+- So sánh xâu (s1 == s2?)
 - resize
 - Thêm kí tự
 - Xoá kí tự
-- So sánh xâu
+- substr
+- stoi, stoll (to_string)
+- count(s.begin(), s.end(), ' '); // counting the number of whitespaces
+- remove(s.begin(), s.end(),' '); // removing all the whitespaces
 
