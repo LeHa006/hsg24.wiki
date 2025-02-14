@@ -13,4 +13,6 @@
 - stoi, stoll (to_string)
 - count(s.begin(), s.end(), ' '); // counting the number of whitespaces
 - remove(s.begin(), s.end(),' '); // removing all the whitespaces
+- a.erase(0, a.find_first_not_of(' ')); //Xoa het ki tu space o dau xau a
+
 
