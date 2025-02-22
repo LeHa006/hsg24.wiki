@@ -1,10 +1,10 @@
 [bai 14 doc ghi file.docx](https://github.com/user-attachments/files/18918169/bai.14.doc.ghi.file.docx)
  
-Nhung thu vien# 
+Nhung thu vien
 iostream
 fstream
 
-ghi vao file# 
+ghi vao file
 
     ofstream outFile("out.txt");
 
@@ -16,7 +16,7 @@ ghi vao file#
 
     outFile.close();
     
- Doc du lieu tu file# 
+ Doc du lieu tu file
 
     ifstream inFile("data/out.txt");
 
