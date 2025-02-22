@@ -14,7 +14,11 @@ ghi vao file#
     
  Doc du lieu tu file# 
     ifstream inFile("data/out.txt");
+
     string s;
+
     while (getline (inFile, s)) {
+
       cout << s << "\n";
+
     }
