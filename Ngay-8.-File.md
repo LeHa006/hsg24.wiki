@@ -1,9 +1,8 @@
 [bai 14 doc ghi file.docx](https://github.com/user-attachments/files/18918169/bai.14.doc.ghi.file.docx)
  
 Nhung thu vien# 
-
-#include <iostream>
-#include <fstream>
+iostream
+fstream
 
 ghi vao file# 
 
