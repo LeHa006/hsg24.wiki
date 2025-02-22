@@ -13,6 +13,7 @@ ghi vao file#
     outFile.close();
     
  Doc du lieu tu file# 
+
     ifstream inFile("data/out.txt");
 
     string s;
