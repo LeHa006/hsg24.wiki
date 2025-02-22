@@ -3,8 +3,8 @@
 Nhung thu vien# 
 
 #include <iostream>
-
 #include <fstream>
+
 ghi vao file# 
 
     ofstream outFile("out.txt");
