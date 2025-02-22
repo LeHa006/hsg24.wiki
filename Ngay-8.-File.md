@@ -15,7 +15,7 @@ ghi vao file
     outFile << 333 << endl;
 
     outFile.close();
-    
+   
  Doc du lieu tu file
 
     ifstream inFile("data/out.txt");
@@ -27,3 +27,8 @@ ghi vao file
       cout << s << "\n";
 
     }
+
+Sinh số ngẫu nhiên:
+![image](https://github.com/user-attachments/assets/8383a7f4-62d2-410e-9bd3-325093cda242)
+
+ 
