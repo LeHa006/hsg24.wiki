@@ -1,1 +1,14 @@
 [bai 14 doc ghi file.docx](https://github.com/user-attachments/files/18918169/bai.14.doc.ghi.file.docx)
+ //ghi vao file
+    ofstream outFile("out.txt");
+    outFile << 111 << endl;
+    outFile << 222 << endl;
+    outFile << 333 << endl;
+    outFile.close();
+    
+    //Doc du lieu tu file
+    ifstream inFile("data/out.txt");
+    string s;
+    while (getline (inFile, s)) {
+      cout << s << "\n";
+    }
