@@ -1,4 +1,5 @@
 [function1.docx](https://github.com/user-attachments/files/19030133/function1.docx)
+
 void myFunction(string fname, int age) {
   cout << fname << " Refsnes. " << age << " years old. \n";
 }
