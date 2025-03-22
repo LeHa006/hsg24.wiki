@@ -1,3 +1,4 @@
+Nguồn tham khảo: https://blog.28tech.com.vn/stl-vector-trong-c
 # # Vector Và Mảng 2 Chiều
 
 Mỗi vector có thể sử dụng như mảng 1 chiều, nếu muốn sử dụng vector như mảng 2 chiều bạn cần sử dụng vector các vector. 
