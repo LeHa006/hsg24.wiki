@@ -14,3 +14,11 @@ Bài 1: Nhập một danh sách các pair<int, string> và sắp xếp chúng d�
 
 Bài 2: Sử dụng tuple để quản lý danh sách sinh viên
 Yêu cầu: Tạo danh sách sinh viên dưới dạng tuple gồm: ID, tên, điểm. 
+
+Bài 3: Hoán đổi hai tuple
+Yêu cầu: Hoán đổi hai tuple với nhau.
+
+Bài 4: Tìm điểm gần nhất:
+Cho một tập hợp các điểm trong mặt phẳng dưới dạng pair<int, int>. Hãy tìm hai điểm có khoảng cách ngắn nhất.
+
+
