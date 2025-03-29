@@ -9,6 +9,8 @@ cout << get<1>(t); //2
 tuple><string, int, string> t = make_tuple(“java”, 100, “python”);
 
 Bài tập bổ sung:
+
 Bài 1: Nhập một danh sách các pair<int, string> và sắp xếp chúng dựa trên giá trị số nguyên. 
-Bài tập 2: Sử dụng tuple để quản lý danh sách sinh viên
+
+Bài 2: Sử dụng tuple để quản lý danh sách sinh viên
 Yêu cầu: Tạo danh sách sinh viên dưới dạng tuple gồm: ID, tên, điểm. 
