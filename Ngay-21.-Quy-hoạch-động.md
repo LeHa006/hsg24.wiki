@@ -40,4 +40,33 @@ o	Công thức truy hồi: Tại mỗi đồ vật i, ta có 2 lựa chọn:
 1.	Không lấy vật i: dp[i][j] = dp[i-1][j].
 2.	Lấy vật i (nếu có thể): dp[i][j] = v[i] + dp[i-1][j - w[i]]. Ta sẽ chọn phương án tốt hơn: dp[i][j] = max(dp[i-1][j], v[i] + dp[i-1][j - w[i]]).
 
+Link youtube tham khảo: https://www.youtube.com/watch?v=8JQOOiFVCMk
+
+Code mẫu:
+
+<img width="3183" height="1422" alt="bai 3" src="https://github.com/user-attachments/assets/aec7ded4-bab8-457d-9aec-6b5cb0467abf" />
+int knapsack(int W, const vector<int>& weights, const vector<int>& values) {
+    int n = weights.size();
+    vector<vector<int>> dp(n + 1, vector<int>(W + 1, 0));
+
+    for (int i = 1; i <= n; ++i) {
+        for (int j = 1; j <= W; ++j) {
+            // Phuong an 1: Khong lay vat i
+            dp[i][j] = dp[i - 1][j];
+            // Phuong an 2: Lay vat i (neu du suc chua)
+            if (j >= weights[i - 1]) {
+                dp[i][j] = max(dp[i][j], values[i - 1] + dp[i - 1][j - weights[i - 1]]);
+            }
+        }
+    }
+    return dp[n][W];
+}
+
+int main() {
+    vector<int> values = {60, 100, 120};
+    vector<int> weights = {10, 20, 30};
+    int W = 50;
+    cout << "Gia tri lon nhat co the lay: " << knapsack(W, weights, values) << endl; // Ket qua: 220
+    return 0;
+}
 
