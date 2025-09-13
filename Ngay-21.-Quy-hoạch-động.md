@@ -30,3 +30,7 @@ o	Cơ sở: dp[0] = 0, dp[1] = 1.
 •	Code (Bottom-Up):
 C++
 <img width="2556" height="1332" alt="a" src="https://github.com/user-attachments/assets/ef617378-1983-4fb0-8b5a-c916e6641997" />
+
+Bài 3:
+[[text](url)](https://viblo.asia/p/bai-toan-cai-tui-va-nhung-ung-dung-xung-quanh-no-maGK7Nke5j2)
+
