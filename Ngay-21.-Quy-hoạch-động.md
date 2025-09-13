@@ -29,7 +29,8 @@ o	Công thức truy hồi: dp[i] = dp[i-1] + dp[i-2].
 o	Cơ sở: dp[0] = 0, dp[1] = 1.
 •	Code (Bottom-Up):
 C++
-#include <iostream>
+
+`#include <iostream>
 #include <vector>
 
 long long fib(int n) {
@@ -47,4 +48,5 @@ int main() {
     std::cout << "So Fibonacci thu 10 la: " << fib(10) << std::endl; // Ket qua: 55
     return 0;
 }
+`
 
