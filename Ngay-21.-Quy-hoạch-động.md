@@ -34,3 +34,10 @@ C++
 Bài 3:
 [[text](url)](https://viblo.asia/p/bai-toan-cai-tui-va-nhung-ung-dung-xung-quanh-no-maGK7Nke5j2)
 
+•	Phân tích:
+o	Trạng thái DP: dp[i][j] là giá trị lớn nhất có thể đạt được khi xét i đồ vật đầu tiên với sức chứa túi là j.
+o	Công thức truy hồi: Tại mỗi đồ vật i, ta có 2 lựa chọn:
+1.	Không lấy vật i: dp[i][j] = dp[i-1][j].
+2.	Lấy vật i (nếu có thể): dp[i][j] = v[i] + dp[i-1][j - w[i]]. Ta sẽ chọn phương án tốt hơn: dp[i][j] = max(dp[i-1][j], v[i] + dp[i-1][j - w[i]]).
+
+
