@@ -1,0 +1,8 @@
+[B1.pdf](https://github.com/user-attachments/files/24267991/B1.pdf)
+[B2.pdf](https://github.com/user-attachments/files/24267992/B2.pdf)
+[B3.pdf](https://github.com/user-attachments/files/24267993/B3.pdf)
+[B4.pdf](https://github.com/user-attachments/files/24267994/B4.pdf)
+[B5.pdf](https://github.com/user-attachments/files/24267995/B5.pdf)
+[B6.pdf](https://github.com/user-attachments/files/24267997/B6.pdf)
+[B7.pdf](https://github.com/user-attachments/files/24267998/B7.pdf)
+[MẢNG ĐÁNH DẤU, ĐẾM PHÂN PHỐI.docx](https://github.com/user-attachments/files/24267999/M.NG.DANH.D.U.D.M.PHAN.PH.I.docx)
