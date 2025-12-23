@@ -1,0 +1,6 @@
+[B1.pdf](https://github.com/user-attachments/files/24306205/B1.pdf)
+[B2.pdf](https://github.com/user-attachments/files/24306206/B2.pdf)
+[B3.pdf](https://github.com/user-attachments/files/24306207/B3.pdf)
+[B4.pdf](https://github.com/user-attachments/files/24306208/B4.pdf)
+[B5.pdf](https://github.com/user-attachments/files/24306209/B5.pdf)
+[MẢNG CỘNG DỒN.docx](https://github.com/user-attachments/files/24306210/M.NG.C.NG.D.N.docx)
